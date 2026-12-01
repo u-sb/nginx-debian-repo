@@ -1,19 +1,19 @@
 Package: libnginx-mod-http-acme
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
-Installed-Size: 11970
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Installed-Size: 11982
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.34), libgcc-s1 (>= 4.2)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-acme_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
-Size: 3212752
-SHA256: 6cf7a564954fa79c60590c977d1c55d1dbdc9e630097d1625931d75e84f9b640
-SHA1: 75e6211323099d4e98bc84dbbcc9de8bd96f5e71
-MD5sum: fe75a576098def541923ccdd3cf013f1
+Filename: pool/main/n/nginx/libnginx-mod-http-acme_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
+Size: 3216376
+SHA256: 0f7353ff5d35536aa3c7b9a9c6dbec159d189057790fcaa56fd20d19e879474b
+SHA1: 913248544b87cd9e91d7b41f564bbfb12cb9bb5a
+MD5sum: b15f36b4d84f04d79ebb8a9ed7b49123
 Description: ACME protocol support for Nginx
  The ngx_http_acme_module implements the Automatic Certificate Management
  Environment (ACMEv2) protocol (RFC 8555) for automated SSL/TLS certificate
@@ -21,20 +21,20 @@ Description: ACME protocol support for Nginx
 
 Package: libnginx-mod-http-auth-pam
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 64
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.14), libpam0g (>= 0.99.7.1)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.14), libpam0g (>= 0.99.7.1)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-auth-pam_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
-Size: 31800
-SHA256: 9374bbea52817fb53033b7ab282440f768cdec0f2d35592029eaf516a0968a0d
-SHA1: 6690ee4d7e8c6e1fdbcd8a3e3ad1ee14973e8124
-MD5sum: 4e15b027bb0bb524adee947e1bb3bbb4
+Filename: pool/main/n/nginx/libnginx-mod-http-auth-pam_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
+Size: 31804
+SHA256: b855c7a625b7a7b0ec6d9f25db7f96a4e0cd3d63bc2109b15fcb6befb65f9e5c
+SHA1: 5ab921aab9ec058b75f70567321b4b354ba978ee
+MD5sum: 6059e426c18a4e3fb88858e650f70d1f
 Description: PAM authentication module for Nginx
  The nginx_http_auth_pam module enables authentication using PAM.
  .
@@ -43,20 +43,20 @@ Description: PAM authentication module for Nginx
 
 Package: libnginx-mod-http-brotli
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 92
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libbrotli1 (>= 0.6.0), libc6 (>= 2.4)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libbrotli1 (>= 0.6.0), libc6 (>= 2.4)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-brotli_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-brotli_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 35416
-SHA256: acbc53a0c6509f4c136ac5a2dcf19203e45eb634f8d47cde1b9f6c60c52ada0c
-SHA1: 7303e6c2ec6ca60531f63b20a37f709d806ee16b
-MD5sum: 324bc59f6e216b566b3e211ebfbe6ac2
+SHA256: 87c73a985c618e901b88413290434abb2fd51fae49589e8986722e4adbe1a415
+SHA1: 2878867631a55cc89ee1ac0a1d0b6d42e31d5ad6
+MD5sum: f6146adf4a6a45e6842267b6fa60e427
 Description: Brotli compression module for Nginx
  The ngx_brotli module enables Brotli dynamic compression and static
  pre-compression support for Nginx web server.
@@ -66,20 +66,20 @@ Description: Brotli compression module for Nginx
 
 Package: libnginx-mod-http-cache-purge
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 88
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.14)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.14)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-cache-purge_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-cache-purge_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 39740
-SHA256: ced5864dc156769ff8dd780e3a9fe73a68888f56fb6fa4ddb9d0ccce2b8614bd
-SHA1: d46578a03058c896896a40fad0421ceb80de861d
-MD5sum: a201407b4dc87469f9a8bc659cdd7d66
+SHA256: e212bdbb1406236c2e291d82768ce09241fb643e5afa7f1cad07e4c5de5b5a46
+SHA1: ffceb6caed2cae95d5076594031c789ffb2eb935
+MD5sum: 3a72fed41d76cc007554dd617b136e7c
 Description: Purge content from Nginx caches
  Cache Purge module adds purging capabilities to Nginx. It allows purging
  content from caches used by all of Nginx proxy modules, like FastCGI, Proxy,
@@ -87,20 +87,20 @@ Description: Purge content from Nginx caches
 
 Package: libnginx-mod-http-dav-ext
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 85
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.33), libxml2 (>= 2.7.4)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.33), libxml2 (>= 2.7.4)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-dav-ext_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
-Size: 39140
-SHA256: b97765887b925cc8e189199a97ad448249cb18ff0c7731e300926ccb916e93dd
-SHA1: 2a795e215248a2cfb1a419ad851a51ec6bef8556
-MD5sum: 743afb03762ffe6593e02d8a178eebfc
+Filename: pool/main/n/nginx/libnginx-mod-http-dav-ext_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
+Size: 39144
+SHA256: c4d89465e38de9fa9df5ba8bb0ee4c28e7b152bbab122bfdc3eb1e8106f27f87
+SHA1: 66261aac105d94d7e824af84f0fc6bf359a8de9a
+MD5sum: aeccd44ab588330fdbdb77854b82492a
 Description: WebDAV missing commands support for Nginx
  WebDAV Ext module complements the Nginx WebDAV module to provide a full
  WebDAV support.
@@ -109,20 +109,20 @@ Description: WebDAV missing commands support for Nginx
 
 Package: libnginx-mod-http-echo
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 94
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.14)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.14)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-echo_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-echo_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 43252
-SHA256: d3ec4c18c9ca1303c7a16a843682cd83a63d1f4be4b26ac4cb7ddff0a2ad90e2
-SHA1: 61e3cc62586a5d358c1fab8dd867cee3852c5640
-MD5sum: 830f67653a573fd4602ad79279a79bc9
+SHA256: 147f0d028d834dbb03cbd1bd883553d8dec6eb2d199bcce8d782422bdeadf404
+SHA1: 588841fce9b25dd626c5f775540a340174d66c09
+MD5sum: e1b2c5c255ef39754da70d3e4f202256
 Description: Bring echo and more shell style goodies to Nginx
  Echo module wraps lots of Nginx internal APIs for streaming input and output,
  parallel/sequential subrequests, timers and sleeping, as well as various meta
@@ -143,20 +143,20 @@ Description: Bring echo and more shell style goodies to Nginx
 
 Package: libnginx-mod-http-fancyindex
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 81
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.33)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.33)
 Suggests: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-fancyindex_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-fancyindex_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 37256
-SHA256: 94f66523e947c683825d19e627b69433930f6546426d514cb1b4a20c73c04408
-SHA1: c0c7394c891c24b7dd2fb20845ac7ce7d9e8d6df
-MD5sum: a23377f625c96f4073f7e761fe137240
+SHA256: c04c48a28f1646424b619156d253fc90eedb8e978fdfa1f0f46232042a0ecb3f
+SHA1: 3ea293389045ce9759429308445100479d5b7d7d
+MD5sum: cb59ee9780268b2a8927a47fa2369a41
 Description: Fancy indexes module for the Nginx
  The Fancy Index module makes possible the generation of file listings, like
  the built-in autoindex module does, but adding a touch of style by introducing
@@ -164,20 +164,20 @@ Description: Fancy indexes module for the Nginx
 
 Package: libnginx-mod-http-geoip
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 65
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.4)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.4)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-geoip_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-geoip_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 30944
-SHA256: d708348760a84f138b9c6704c5968eb28f80e1bde5922df0f9a4284ac6ff12b8
-SHA1: dff4dbecdc883974d2c56ada10c9f7251f00c858
-MD5sum: 693a2474e7c15dbb05308f57b58363e7
+SHA256: 09b6e84332dce7cecd30f7502882f6b4090a2be8777762cfe711ca9912bf9521
+SHA1: afeaa040b29ce9bb46fcbfae2e651bf6f6b112be
+MD5sum: 49438acd80d486cb6fb6281d3c775d97
 Description: GeoIP HTTP module for Nginx
  The ngx_http_geoip module creates variables with values depending on the
  client IP address, using the precompiled MaxMind databases.
@@ -187,20 +187,20 @@ Description: GeoIP HTTP module for Nginx
 
 Package: libnginx-mod-http-geoip2
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 68
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-geoip2_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-geoip2_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 33388
-SHA256: a182e4c205b37f0fe64c30f918b9f16f019b8dfd80fb12572e33395729c5f969
-SHA1: 869bdbc5fad201f4601a27583fd02f116ec1ed0b
-MD5sum: aae49d630b696c36b8412b2e4e433f6b
+SHA256: 2134d4e22e61834fc7f05fc59545614c66681ef1a53771f18f4aec9aad1397a7
+SHA1: 62935111c44d6b779458d5365d039b5c967640bd
+MD5sum: 2f3bdbc2997b15a97eb2864ab25b435e
 Description: GeoIP2 HTTP module for Nginx
  The ngx_http_geoip2 module creates variables with values depending on the
  client IP address, using the precompiled MaxMind GeoIP2 databases.
@@ -210,20 +210,20 @@ Description: GeoIP2 HTTP module for Nginx
 
 Package: libnginx-mod-http-headers-more-filter
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 81
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.14)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.14)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-headers-more-filter_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-headers-more-filter_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 37048
-SHA256: 74ec4ba1ff37d745c86d43596d2ad06d86630aab78d9ae4eb10de5d68295ae29
-SHA1: 7c5f245f45172de5a09c949242f4956e33985722
-MD5sum: 249cbe6c9ba81e25299087f235d6c48b
+SHA256: 991d87149ab412be88d22e3a730ae0a9ccc11315cce56abace54b4769a5fc7d7
+SHA1: 3b71e55c071825985eac7f3599b03601907007fd
+MD5sum: b59a81ef631a101e824f62e844ef7c4c
 Description: Set and clear input and output headers for Nginx
  The Headers More module allows you to add, set, or clear any output or input
  header that you specify.
@@ -234,20 +234,20 @@ Description: Set and clear input and output headers for Nginx
 
 Package: libnginx-mod-http-image-filter
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 80
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.14), libgd3 (>= 2.1.0~alpha~)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.14), libgd3 (>= 2.1.0~alpha~)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-image-filter_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-image-filter_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 36500
-SHA256: c0b1b942faeea706ff616b70b3c9c5e50d8ecd005e178702db026f869bea1b0b
-SHA1: ad7f2a336ca0d26716df37c51ed8af20181c87f8
-MD5sum: 5a1515d574a8c00d45baafe24259db31
+SHA256: 3cbeeb344c3ae7115a30e3696032f91a642dcc081227f91ecbb9de872bf04adb
+SHA1: a3de25336361740a71200299abc44737f86cf3a5
+MD5sum: 64e4668099ee51cdd3cb102176fafd67
 Description: HTTP image filter module for Nginx
  The ngx_http_image_filter module is a filter that transforms images in JPEG,
  GIF, and PNG formats.
@@ -257,40 +257,40 @@ Description: HTTP image filter module for Nginx
 
 Package: libnginx-mod-http-ipdb
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 73
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.14), libjson-c5 (>= 0.15)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.14), libjson-c5 (>= 0.15)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-ipdb_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-ipdb_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 34716
-SHA256: 6d6859e1c893aff27810befa38ccd30ceb79e55a3b8b02117c7e391311cf532a
-SHA1: 9636ffc5d70240d68b31da2936367ef24fd81c1b
-MD5sum: 01b5dce62edb600541a17c106c67efa4
+SHA256: 34742b6850fd76cfad16c81b747203f5099b91498fad04e59b9bb6e5b6f8e943
+SHA1: 9c11a3072115012c6cfd88acf358128b6907b2f2
+MD5sum: 0fe76abc79671ffb786ed8362e78c9e8
 Description: IPDB IP database support for Nginx
  The ngx_http_ipdb_module enables creating variables with values depending on
  the client IP address using the IPIP.net IPDB database format.
 
 Package: libnginx-mod-http-lua
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 518
-Depends: libnginx-mod-http-ndk (= 1.31.10-1nwtf+403+ubuntu22.04u1), lua-resty-core, nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.33), libluajit-5.1-2 (>= 2.0.4+dfsg)
+Depends: libnginx-mod-http-ndk (= 1.31.10-1nwtf+404+ubuntu22.04u1), lua-resty-core, nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.33), libluajit-5.1-2 (>= 2.0.4+dfsg)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-lua_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
-Size: 189408
-SHA256: 24439990c20df31e5e38abb4a961eba92325f62ef820fdc5e262ed19f4b31b78
-SHA1: f7bd7fdab1d55ffb25246fb8bb7b0c9460b2d90e
-MD5sum: 753597e28f4a3d31f2137a9e52f769f3
+Filename: pool/main/n/nginx/libnginx-mod-http-lua_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
+Size: 189404
+SHA256: cbc7420713c0148163ed9988de77c2a8867c1a5981bff34768487453e7cdf835
+SHA1: 8b37d0b11ffc91354639919116140a48b6657d82
+MD5sum: 96452f6d569c9d6a97f340a737c88577
 Description: Lua module for Nginx
  Embed Lua runtime into nginx.
  .
@@ -301,20 +301,20 @@ Description: Lua module for Nginx
 
 Package: libnginx-mod-http-ndk
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 68
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.4)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.4)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-ndk_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-ndk_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 32124
-SHA256: 56f51134bfc24937832e20d12787e98e111b0f89ef440d683974f244c13bd0fa
-SHA1: 900fda222dc7881eccc22a79742fd9a6a71c1f06
-MD5sum: b75cfeba880e6d5741fd6309a3c34ce7
+SHA256: ec6d0a53f1d4f9f8614f425b1585424e07d2aebea8ce27dfae8bc690224b9ef4
+SHA1: 1c9b7cdabe006829d85c36b1a63b1134f365218a
+MD5sum: 09245218531de78429e14bda6c92075c
 Description: Nginx Development Kit module
  The NDK is an Nginx module that is designed to extend the core functionality of
  the excellent Nginx webserver in a way that can be used as a basis of other
@@ -327,21 +327,21 @@ Description: Nginx Development Kit module
 
 Package: libnginx-mod-http-perl
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 123
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), perl, perlapi-5.34.0, libc6 (>= 2.34), libperl5.34 (>= 5.34.0)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), perl, perlapi-5.34.0, libc6 (>= 2.34), libperl5.34 (>= 5.34.0)
 Recommends: nginx
 Replaces: nginx-extras (<< 1.9.14-1)
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-perl_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-perl_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 45124
-SHA256: 5085a82c59534881aa819baf19a3045e479d9de8be0417d274512fafe379c1be
-SHA1: 2076353c6e33cd78c9d287cd3e012392f7d45a4d
-MD5sum: d7991945c44e078b141d1b411d943eb3
+SHA256: b02d75e9844812c848f537a9c2c9b0a5979f096ffe63bd8100d28dea7e953c95
+SHA1: f7416daf3e79c95b5864149d580c27608ecb2219
+MD5sum: f3035c770e48ebac00c901ad98f1e8f8
 Description: Perl module for Nginx
  Embed Perl runtime into nginx.
  .
@@ -352,20 +352,20 @@ Description: Perl module for Nginx
 
 Package: libnginx-mod-http-subs-filter
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 68
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.14)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.14)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-subs-filter_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
-Size: 34692
-SHA256: 7dbbe1277e646c5fba399e1f2aca5fafbc304779e525ab156d8bb20b35eadbaa
-SHA1: 6a1d53ccd3607bdd1063c051704681016ea5e376
-MD5sum: 3cd726116920511c1e0b8b068037d4b3
+Filename: pool/main/n/nginx/libnginx-mod-http-subs-filter_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
+Size: 34696
+SHA256: 48857f5f73c0f7722c57f5b2f23a11c8ac7905431be6cc28b8437c01a789f7b4
+SHA1: e086cb048ebde0dd76d6fc09d16ba1e40ebdc700
+MD5sum: 5941854979ac8bc22f2fac79784992b8
 Description: Substitution filter module for Nginx
  Subsitution Nginx module can do both regular expression and fixed string
  substitutions on response bodies. The module is quite different from Nginx's
@@ -374,20 +374,20 @@ Description: Substitution filter module for Nginx
 
 Package: libnginx-mod-http-uploadprogress
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 85
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.14)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.14)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-uploadprogress_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-uploadprogress_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 38216
-SHA256: e87663659fbb6c44e72e1686fcb3eec8b80aef37279ee6c3e8c34149b77e962d
-SHA1: ce2012f504d183a1e19943c83867577ce02c5092
-MD5sum: 803e305e2951da2ebc1d5672aa04fef2
+SHA256: bf4501d6b5751d5caeb53d3f6bd6600e14fe16c4093234efbbede3ee7c43a9ee
+SHA1: b0659f69a00c2f9c7bf542d7fde5549af1f87114
+MD5sum: 2f6d2e9bc1ce8a261cf89a8b3b581876
 Description: Upload progress system for Nginx
  Upload progress module is an implementation of an upload progress system, that
  monitors RFC1867 POST uploads as they are transmitted to upstream servers.
@@ -398,20 +398,20 @@ Description: Upload progress system for Nginx
 
 Package: libnginx-mod-http-upstream-fair
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 68
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.4)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.4)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-upstream-fair_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-upstream-fair_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 34828
-SHA256: b38684876d443f411deef1f55aea55f22f1f2ec0e96db6fec957d299652e3599
-SHA1: cb248e58d9f938c5acbeeb53c75bdbe8a1aebc98
-MD5sum: f3e2bf742b306b47d41a08ccc2041867
+SHA256: ebf07dfb7e929c8b3ef13195bf0fdf38fe336f791d822b4004b9e1c1c52857fe
+SHA1: 524e2906444557257df66806209e08fbb5857cc3
+MD5sum: 6c08bfdd25f55951459b9ea84d200990
 Description: Nginx Upstream Fair Proxy Load Balancer
  The Nginx fair proxy balancer enhances the standard round-robin load balancer
  provided with Nginx so that it tracks busy backend servers and adjusts
@@ -419,20 +419,20 @@ Description: Nginx Upstream Fair Proxy Load Balancer
 
 Package: libnginx-mod-http-xslt-filter
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 80
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.14), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.14), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-xslt-filter_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-xslt-filter_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 35496
-SHA256: 26bc7a57586660de67e453fe2a93e6743be2ae618a6784da918758fb76ffb5c7
-SHA1: bb37984c80f02fe0d0334d8a8b462daaff8c3458
-MD5sum: 741836cb5fb9d7301161d46de545de0e
+SHA256: 5d6e211b4ba3f63d7d287a6293c4d334ddc81b98445ac1fbf5ac825c187f7c59
+SHA1: 9fe9d62f248744e49a3af31a7bd2a59ddf0784c1
+MD5sum: c6022c7dea8be2956776eee518df889e
 Description: XSLT Transformation module for Nginx
  The ngx_http_xslt_filter module is a filter that transforms XML responses
  using one or more XSLT stylesheets.
@@ -442,20 +442,20 @@ Description: XSLT Transformation module for Nginx
 
 Package: libnginx-mod-http-zstd
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 697
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.33)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.33)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-http-zstd_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-http-zstd_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 229068
-SHA256: 0a9bbfbf596843aa4b44806e0dafa849346912f4360eee5d1528ce4e59200a20
-SHA1: 2395d7303514130bfcb37106f2c731e0f22fa106
-MD5sum: 7d342f98d1f15d08bd72b4632aa4bf34
+SHA256: f601100790295e742b59a434ed6a70879e08e1d670e6f123bad755fa64535420
+SHA1: d5ed6b38761e54f3d9fe3b2cb9d9ab570fa35734
+MD5sum: b38652301e6868c7cb04183f8e26f42f
 Description: Zstandard compression module for Nginx
  The ngx_zstd module enables Zstandard (zstd) dynamic compression and static
  pre-compression support for Nginx web server.
@@ -465,20 +465,20 @@ Description: Zstandard compression module for Nginx
 
 Package: libnginx-mod-mail
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 168
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.14)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.14)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-mail_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-mail_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 68248
-SHA256: 29888e9b023c23a49553c0909f1c8b0ef50edbbda1276d712cdf06cc00428720
-SHA1: 0d982f25b1f3eab31b918f9a4fa26fccca4e9514
-MD5sum: c2155cde4146c0cd37827659d535b45c
+SHA256: a2d13917c3a3509cc236088e3801ed35b23eb12cf99e4885e869b7fb52b9e179
+SHA1: 59314e35131ee41dc88633928ddd775d37ddb89f
+MD5sum: edcef4df69eda10c7fe575e12cc3d93c
 Description: Mail module for Nginx
  The nginx_mail module adds mail proxy support to nginx.
  .
@@ -487,20 +487,20 @@ Description: Mail module for Nginx
 
 Package: libnginx-mod-nchan
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 732
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.29)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.29)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-nchan_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-nchan_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 268112
-SHA256: 628db15769743c3e44013a09b87f686e6df789dfe4a451aa9dde9aba0d42faf8
-SHA1: 9ec4552319b424d54e2bbda5ae2347fa7e63a84c
-MD5sum: ed1d3842a9141825fb4ff353d713ed57
+SHA256: 88e999e7205863d115817b9618bb31fd4ab5d574bcc0c25ea0b229e040e56354
+SHA1: ab90736fc64b5c33036b3393fbb3f0ee681cddde
+MD5sum: a3f238904c9001b0e1b4309a46c475f3
 Description: Fast, flexible pub/sub server for Nginx
  Nchan is a scalable, flexible pub/sub server for the modern web, It can be
  configured as a standalone server, or as a shim between your application and
@@ -513,40 +513,40 @@ Description: Fast, flexible pub/sub server for Nginx
 
 Package: libnginx-mod-rtmp
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 374
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.33)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.33)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-rtmp_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-rtmp_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 146304
-SHA256: ca27b51af5954aad431779ddb254651a21f728ca79b42ceed5d6cea871233c50
-SHA1: d2a3236727b39834de3173c725356fb260079811
-MD5sum: 04990cbb9cbbdaee49d4f8035ab10979
+SHA256: 76235bcd4f6bddc3b305cfda38e8c8ba0dfde270e04e5adb96d095ff1aa2d234
+SHA1: cb5b5b3f89de8830db9848854278beb010eaae16
+MD5sum: 255a8b11c96273330c0a5aa9158bed83
 Description: RTMP support for Nginx
  The nginx RTMP module is a fully-featured streaming solution implemented in
  nginx.
 
 Package: libnginx-mod-stream
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 273
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.33)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.33)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-stream_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-stream_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 105752
-SHA256: 2eaf64128994c7c33d2f8a764d58309b8f09dda248f27aeae3b0f544c58e1f93
-SHA1: 3d067d4012489a497f14f69748925095bcae19c2
-MD5sum: 3a46a30c1c9b4668119378f49718049a
+SHA256: d665956930c07132c9982dd0c7f7600b90af203c0ac13456d131f7e76a622c7a
+SHA1: 86b6c7e803ddad564cb235912e9813d63e0aed5e
+MD5sum: b53c100489d70b22d28b22919254f725
 Description: Stream module for Nginx
  The nginx_stream module adds stream proxy support to nginx.
  .
@@ -556,20 +556,20 @@ Description: Stream module for Nginx
 
 Package: libnginx-mod-stream-geoip
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 65
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-stream (= 1.31.10-1nwtf+403+ubuntu22.04u1)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-stream (= 1.31.10-1nwtf+404+ubuntu22.04u1)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-stream-geoip_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-stream-geoip_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 30036
-SHA256: ceebaf5a4f699f7271ceb1ee12473183c2e8eecf47a7bcadca03d68bc6d1eee7
-SHA1: 3e6481d64230fff8dfa1bdac42f3bb89ca06afad
-MD5sum: 1e25b750c7c3c450604fe4d3b386f5fd
+SHA256: dfa959d1a1660617477aa8867669822ef12a2443f68adec8f1021593aa8eecd9
+SHA1: 473e403c75a8c63b28a399b357c104232aceaaf5
+MD5sum: 813eaee6ddc89693b400efded4d0f81c
 Description: GeoIP Stream module for Nginx
  The ngx_stream_geoip module creates variables with values depending on the
  client IP address, using the precompiled MaxMind databases.
@@ -579,20 +579,20 @@ Description: GeoIP Stream module for Nginx
 
 Package: libnginx-mod-stream-geoip2
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 68
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2), libnginx-mod-stream (= 1.31.10-1nwtf+403+ubuntu22.04u1)
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2), libnginx-mod-stream (= 1.31.10-1nwtf+404+ubuntu22.04u1)
 Recommends: nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/libnginx-mod-stream-geoip2_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
+Filename: pool/main/n/nginx/libnginx-mod-stream-geoip2_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
 Size: 33016
-SHA256: 7297117c7385e9fc0b0e0148cabfd6c6fd06d2d6fad6f5d2dbcde6c1a3442ed6
-SHA1: 5a4d64c3b13348b994cc83c0cb5a7ffa2f7308e2
-MD5sum: ed8c17c873784b737927d755c95c4c04
+SHA256: e715050d17133520f874a626c72147479bf649dbc45a28630c22303f7ee018ae
+SHA1: a0cd64b10a7239ac5f0372779bdd62a03d6e2eef
+MD5sum: 9ab01bf566a4daddf3b34cd18d10bf3b
 Description: GeoIP2 Stream module for Nginx
  The ngx_stream_geoip2 module creates variables with values depending on the
  client IP address, using the precompiled MaxMind GeoIP2 databases.
@@ -653,20 +653,20 @@ Description: Simple LRU cache for the ngx_lua module
  get inherited by the workers via fork()).
 
 Package: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: all
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 40
-Depends: nginx-core (>= 1.31.10-1nwtf+403+ubuntu22.04u1), nginx-core (<< 1.31.10-1nwtf+403+ubuntu22.04u1.1~), libnginx-mod-stream (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-brotli (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-zstd (= 1.31.10-1nwtf+403+ubuntu22.04u1)
+Depends: nginx-core (>= 1.31.10-1nwtf+404+ubuntu22.04u1), nginx-core (<< 1.31.10-1nwtf+404+ubuntu22.04u1.1~), libnginx-mod-stream (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-brotli (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-zstd (= 1.31.10-1nwtf+404+ubuntu22.04u1)
 Provides: httpd, httpd-cgi
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/nginx_1.31.10-1nwtf+403+ubuntu22.04u1_all.deb
+Filename: pool/main/n/nginx/nginx_1.31.10-1nwtf+404+ubuntu22.04u1_all.deb
 Size: 27288
-SHA256: 9478dd3b7fae1cda1a08759a94aef9255046e841e6fdac9a4a462b8e04baa835
-SHA1: da60da1e43899228021137ebca9b8c6a7b3eb99e
-MD5sum: a1ed0cfc613b05c8c246fe34a12be26c
+SHA256: 3f4173e6da8392c2182060c8792b6944b24f5f139f1f68afdce0008cacd28a25
+SHA1: 568a2980b581fd2140cef89b8cc7920e69776e19
+MD5sum: d0f4011b1835f0a5b2ae3a8df464fbfd
 Description: small, powerful, scalable web/proxy server
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server
@@ -676,7 +676,7 @@ Description: small, powerful, scalable web/proxy server
 
 Package: nginx-common
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: all
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 348
@@ -686,11 +686,11 @@ Multi-Arch: foreign
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/nginx-common_1.31.10-1nwtf+403+ubuntu22.04u1_all.deb
-Size: 98624
-SHA256: a9ae1ae3d24e3c65046ac24d09cbb558c82d92ee4c1f42553ff2f7f89105b1dd
-SHA1: b3c0be7fccd8eafdb7ecf355820ce194bf1de7df
-MD5sum: 10be97dda274c5ff14a5e408cc7b3a07
+Filename: pool/main/n/nginx/nginx-common_1.31.10-1nwtf+404+ubuntu22.04u1_all.deb
+Size: 98612
+SHA256: 89b9649968c0c336ae09c465bc777dad0068ccdd0726a31ddaf1b9eb1b574d3a
+SHA1: d0348aae3d0d8a5b3befe4981c7eb4617693aa8c
+MD5sum: f2c515dffd5650133ed1e69a5de9a08b
 Description: small, powerful, scalable web/proxy server - common files
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server
@@ -701,23 +701,23 @@ Description: small, powerful, scalable web/proxy server - common files
 
 Package: nginx-core
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: amd64
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
-Installed-Size: 8145
-Depends: nginx-common (= 1.31.10-1nwtf+403+ubuntu22.04u1), iproute2, libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libpcre3, zlib1g (>= 1:1.1.4)
-Suggests: nginx-doc (= 1.31.10-1nwtf+403+ubuntu22.04u1)
+Installed-Size: 8153
+Depends: nginx-common (= 1.31.10-1nwtf+404+ubuntu22.04u1), iproute2, libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libpcre3, zlib1g (>= 1:1.1.4)
+Suggests: nginx-doc (= 1.31.10-1nwtf+404+ubuntu22.04u1)
 Breaks: nginx (<< 1.4.5-1), nginx-full (<< 1.18.0-1)
 Replaces: nginx-full (<< 1.18.0-1)
 Provides: httpd, httpd-cgi, nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/nginx-core_1.31.10-1nwtf+403+ubuntu22.04u1_amd64.deb
-Size: 2497784
-SHA256: 23c8f0b4a123cc48712684a247452b196e9a3304616b3e5d06dd7f3076b8d402
-SHA1: 04271b3a619fcf549fdbc173fa65841ada296062
-MD5sum: 05fbb31f1c21bf899bbdc9bcb0fa55a7
+Filename: pool/main/n/nginx/nginx-core_1.31.10-1nwtf+404+ubuntu22.04u1_amd64.deb
+Size: 2498564
+SHA256: 1aef976dc7358f487bfe31d3a35ffcc582d4282b259b90b4ab8622fb8fc1b725
+SHA1: c5cb7e1b3d9fe9c8a078620ec3ffb21a6f4b9811
+MD5sum: cc82a4928cf9f0c1116381b55c4da6a9
 Description: nginx web/proxy server (core binary package)
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server
@@ -728,19 +728,19 @@ Description: nginx web/proxy server (core binary package)
 
 Package: nginx-dev
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: all
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 869
-Depends: debhelper-compat (= 13), dpkg-dev (>= 1.15.5), libgd-dev, libgeoip-dev, libpcre3-dev, libperl-dev, libssl-dev, libxslt1-dev, po-debconf, quilt, zlib1g-dev, nginx-core (>= 1.31.10-1nwtf+403+ubuntu22.04u1), nginx-core (<< 1.31.10-1nwtf+403+ubuntu22.04u1.1~)
+Depends: debhelper-compat (= 13), dpkg-dev (>= 1.15.5), libgd-dev, libgeoip-dev, libpcre3-dev, libperl-dev, libssl-dev, libxslt1-dev, po-debconf, quilt, zlib1g-dev, nginx-core (>= 1.31.10-1nwtf+404+ubuntu22.04u1), nginx-core (<< 1.31.10-1nwtf+404+ubuntu22.04u1.1~)
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/nginx-dev_1.31.10-1nwtf+403+ubuntu22.04u1_all.deb
+Filename: pool/main/n/nginx/nginx-dev_1.31.10-1nwtf+404+ubuntu22.04u1_all.deb
 Size: 140116
-SHA256: 58c7ff2ad3d31fea7e390d605c637ac41fab3d6921569502382539633f17c6be
-SHA1: f053a3792b07a26f864ce26b1b27b2b7bad2ee28
-MD5sum: 49abd294a7dd750297d5af2749f68817
+SHA256: d60bd5f8009c66cdc04e309fea63623e179febc30fe2053c0e72d053d5772095
+SHA1: 10fa593b34ef0fe78a64daa789cd07c1820905d7
+MD5sum: 45838e195b85d8b683e1f62672a30d16
 Description: nginx web/proxy server - development headers
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server
@@ -752,7 +752,7 @@ Description: nginx web/proxy server - development headers
 
 Package: nginx-doc
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: all
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 65
@@ -760,11 +760,11 @@ Multi-Arch: foreign
 Homepage: https://nginx.net
 Priority: optional
 Section: doc
-Filename: pool/main/n/nginx/nginx-doc_1.31.10-1nwtf+403+ubuntu22.04u1_all.deb
-Size: 38796
-SHA256: ef90bf3bcbca8a1206d89c77a828e12ff1382962ba52c37523e412652a81aca9
-SHA1: 2c955699229be08d2fb0c3788d83d16ab2ec36cd
-MD5sum: f9a636e5b3601eccdaa0289e77bdcb84
+Filename: pool/main/n/nginx/nginx-doc_1.31.10-1nwtf+404+ubuntu22.04u1_all.deb
+Size: 38792
+SHA256: 39ece98c701bef0a593669a15ee53bdae53fc901ef401e5b6bffd7de6e76eebc
+SHA1: 67b29abd1fbca3376d4dfe417c6a4ccc2bbfe552
+MD5sum: 247fb2a9749a9f9bfdeae61b1ef5667b
 Description: small, powerful, scalable web/proxy server - documentation
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server
@@ -774,21 +774,21 @@ Description: small, powerful, scalable web/proxy server - documentation
 
 Package: nginx-extras
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: all
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 44
-Depends: nginx-full (>= 1.31.10-1nwtf+403+ubuntu22.04u1), nginx-full (<< 1.31.10-1nwtf+403+ubuntu22.04u1.1~), libnginx-mod-http-acme (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-auth-pam (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-dav-ext (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-echo (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-geoip (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-geoip2 (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-image-filter (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-ipdb (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-lua (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-perl (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-uploadprogress (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-upstream-fair (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-xslt-filter (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-mail (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-nchan (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-stream-geoip (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-stream-geoip2 (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-rtmp (= 1.31.10-1nwtf+403+ubuntu22.04u1)
-Suggests: nginx-doc (= 1.31.10-1nwtf+403+ubuntu22.04u1)
+Depends: nginx-full (>= 1.31.10-1nwtf+404+ubuntu22.04u1), nginx-full (<< 1.31.10-1nwtf+404+ubuntu22.04u1.1~), libnginx-mod-http-acme (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-auth-pam (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-dav-ext (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-echo (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-geoip (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-geoip2 (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-image-filter (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-ipdb (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-lua (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-perl (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-uploadprogress (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-upstream-fair (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-xslt-filter (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-mail (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-nchan (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-stream-geoip (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-stream-geoip2 (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-rtmp (= 1.31.10-1nwtf+404+ubuntu22.04u1)
+Suggests: nginx-doc (= 1.31.10-1nwtf+404+ubuntu22.04u1)
 Provides: httpd, httpd-cgi, nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/nginx-extras_1.31.10-1nwtf+403+ubuntu22.04u1_all.deb
-Size: 28656
-SHA256: 6ecd1419caaba7a0cf6ec7672363623323dacb1a3d770214897ef528f06152e2
-SHA1: c3b13450e84507a18a05cc92996f90875acab571
-MD5sum: 25a0768a25e2ccf90a15987e41b53ad5
+Filename: pool/main/n/nginx/nginx-extras_1.31.10-1nwtf+404+ubuntu22.04u1_all.deb
+Size: 28652
+SHA256: 8431a90368b8ad6c85b3b794c3fb0eea68c84196edc19d0de48a0fce018187e8
+SHA1: 712b36ed04e44f195fe3127de42606263a1463ae
+MD5sum: cca9426c76d36a7bf0048c4cb99b72ff
 Description: nginx web/proxy server (extended metapackage)
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server
@@ -816,21 +816,21 @@ Description: nginx web/proxy server (extended metapackage)
 
 Package: nginx-full
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: all
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 40
-Depends: nginx (>= 1.31.10-1nwtf+403+ubuntu22.04u1), nginx (<< 1.31.10-1nwtf+403+ubuntu22.04u1.1~), libnginx-mod-http-headers-more-filter (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-cache-purge (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-fancyindex (= 1.31.10-1nwtf+403+ubuntu22.04u1), libnginx-mod-http-subs-filter (= 1.31.10-1nwtf+403+ubuntu22.04u1)
-Suggests: nginx-doc (= 1.31.10-1nwtf+403+ubuntu22.04u1)
+Depends: nginx (>= 1.31.10-1nwtf+404+ubuntu22.04u1), nginx (<< 1.31.10-1nwtf+404+ubuntu22.04u1.1~), libnginx-mod-http-headers-more-filter (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-cache-purge (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-fancyindex (= 1.31.10-1nwtf+404+ubuntu22.04u1), libnginx-mod-http-subs-filter (= 1.31.10-1nwtf+404+ubuntu22.04u1)
+Suggests: nginx-doc (= 1.31.10-1nwtf+404+ubuntu22.04u1)
 Provides: httpd, httpd-cgi, nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/nginx-full_1.31.10-1nwtf+403+ubuntu22.04u1_all.deb
+Filename: pool/main/n/nginx/nginx-full_1.31.10-1nwtf+404+ubuntu22.04u1_all.deb
 Size: 27380
-SHA256: 60a36758aae3fac1bf8537c02992444ebcfb27df0c7489b01df779f79dce5dfb
-SHA1: 7cb60d5e20101bb4f81ddc0594407bcdf17ace2e
-MD5sum: 03ab2ae1ac1f40c38ed0f0e281f48178
+SHA256: f8a65b7cefdf5e981ad1f1d54d0de95a395062d6da2f6610ddf468300e07a237
+SHA1: 71bd78d5934397492e6175ea15ccd347efcbf926
+MD5sum: 495bbcd55cb219b7e09f4d9b4fe79a90
 Description: nginx web/proxy server (standard metapackage)
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server
@@ -841,21 +841,21 @@ Description: nginx web/proxy server (standard metapackage)
 
 Package: nginx-light
 Source: nginx
-Version: 1.31.10-1nwtf+403+ubuntu22.04u1
+Version: 1.31.10-1nwtf+404+ubuntu22.04u1
 Architecture: all
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 43
-Depends: nginx-core (>= 1.31.10-1nwtf+403+ubuntu22.04u1), nginx-core (<< 1.31.10-1nwtf+403+ubuntu22.04u1.1~)
-Suggests: nginx-doc (= 1.31.10-1nwtf+403+ubuntu22.04u1)
+Depends: nginx-core (>= 1.31.10-1nwtf+404+ubuntu22.04u1), nginx-core (<< 1.31.10-1nwtf+404+ubuntu22.04u1.1~)
+Suggests: nginx-doc (= 1.31.10-1nwtf+404+ubuntu22.04u1)
 Provides: httpd, httpd-cgi, nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/nginx-light_1.31.10-1nwtf+403+ubuntu22.04u1_all.deb
+Filename: pool/main/n/nginx/nginx-light_1.31.10-1nwtf+404+ubuntu22.04u1_all.deb
 Size: 27800
-SHA256: d05200cdf1134a1f3e065b8a8aa76cd05f7ec114670bc008b2604768f766f675
-SHA1: 1733022d09716d23586a3f1fa1c5c966d010b4d5
-MD5sum: 4d8a0c97088ebb66ea15d8cd02489e08
+SHA256: 3ec888ccf4829119eeff008b790f54378a497ef117f30092f9b8e0704c0a5da6
+SHA1: 41a710f6e18451c959a2d42300b4010647e9cbc5
+MD5sum: b03d8457f14d6bfe777944cb21fbd2c7
 Description: nginx web/proxy server (basic metapackage)
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server

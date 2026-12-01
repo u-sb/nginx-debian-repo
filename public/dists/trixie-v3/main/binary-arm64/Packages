@@ -24,20 +24,20 @@ Description: New FFI-based Lua API for NGINX Lua module
  is always interpreted (slowly).
 
 Package: nginx
-Version: 2:1.31.10-1nwtf+403+deb13u1+v3
+Version: 2:1.31.10-1nwtf+404+deb13u1+v3
 Architecture: all
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 79
-Depends: nginx-core (>= 2:1.31.10-1nwtf+403+deb13u1+v3), nginx-core (<< 2:1.31.10-1nwtf+403+deb13u1+v3.1~), libnginx-mod-stream (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-brotli (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-zstd (= 2:1.31.10-1nwtf+403+deb13u1+v3)
+Depends: nginx-core (>= 2:1.31.10-1nwtf+404+deb13u1+v3), nginx-core (<< 2:1.31.10-1nwtf+404+deb13u1+v3.1~), libnginx-mod-stream (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-brotli (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-zstd (= 2:1.31.10-1nwtf+404+deb13u1+v3)
 Provides: httpd, httpd-cgi
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/nginx_1.31.10-1nwtf+403+deb13u1+v3_all.deb
-Size: 67868
-SHA256: 957fb54f7523cf6b72a9766b2cf81bdd127ab5f8d1e9e3b3c1c3a397d838bcdf
-SHA1: ccab2481e9195b1ff9f638608f185d5a01a480f5
-MD5sum: 02a399108c19c6a4ef769511fb6bfdc8
+Filename: pool/main/n/nginx/nginx_1.31.10-1nwtf+404+deb13u1+v3_all.deb
+Size: 67872
+SHA256: 3e40baf8643807121056891d7505e6879f076f52f52576226ad76129013e8cb3
+SHA1: 0f97caf474b8f8479013c46ad4f611d0d8c80e22
+MD5sum: a9dba09323cdf0ca74faf032bc5eb991
 Description: small, powerful, scalable web/proxy server
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server
@@ -47,7 +47,7 @@ Description: small, powerful, scalable web/proxy server
 
 Package: nginx-common
 Source: nginx
-Version: 2:1.31.10-1nwtf+403+deb13u1+v3
+Version: 2:1.31.10-1nwtf+404+deb13u1+v3
 Architecture: all
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 383
@@ -57,11 +57,11 @@ Multi-Arch: foreign
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/nginx-common_1.31.10-1nwtf+403+deb13u1+v3_all.deb
-Size: 135948
-SHA256: b281cc5ba39604e95f6c0a2158eaa736d3a9b95a8d183d12b15673006ae849e5
-SHA1: b9d9771e3792d5db7456b595f77ea40cbbb6c8f9
-MD5sum: 8996fc72d57719c22f5ff90bd8b7a9c7
+Filename: pool/main/n/nginx/nginx-common_1.31.10-1nwtf+404+deb13u1+v3_all.deb
+Size: 135976
+SHA256: af947764801d0eab88e1cd636bfd134932f0358a709fe63e4c756ccef620b8d2
+SHA1: ebc9495764602b80d1ff5dbe5c950d4518828e5c
+MD5sum: 537bd72c968901780893f175a64986ee
 Description: small, powerful, scalable web/proxy server - common files
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server
@@ -72,19 +72,19 @@ Description: small, powerful, scalable web/proxy server - common files
 
 Package: nginx-dev
 Source: nginx
-Version: 2:1.31.10-1nwtf+403+deb13u1+v3
+Version: 2:1.31.10-1nwtf+404+deb13u1+v3
 Architecture: all
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 907
-Depends: debhelper-compat (= 13), dpkg-dev (>= 1.15.5), libgd-dev, libgeoip-dev, libpcre3-dev, libperl-dev, libssl-dev, libxslt1-dev, po-debconf, quilt, zlib1g-dev, nginx-core (>= 2:1.31.10-1nwtf+403+deb13u1+v3), nginx-core (<< 2:1.31.10-1nwtf+403+deb13u1+v3.1~)
+Depends: debhelper-compat (= 13), dpkg-dev (>= 1.15.5), libgd-dev, libgeoip-dev, libpcre3-dev, libperl-dev, libssl-dev, libxslt1-dev, po-debconf, quilt, zlib1g-dev, nginx-core (>= 2:1.31.10-1nwtf+404+deb13u1+v3), nginx-core (<< 2:1.31.10-1nwtf+404+deb13u1+v3.1~)
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/nginx-dev_1.31.10-1nwtf+403+deb13u1+v3_all.deb
-Size: 179700
-SHA256: 3a71ef403c67026bae15f777ff72f986b09bbc6622c32e5657b7984beab422e0
-SHA1: eb3ff580a285c928866ab9adbddbcd4d6a9126f1
-MD5sum: 2a628db0d41a3f71c983d0e4bb0e025b
+Filename: pool/main/n/nginx/nginx-dev_1.31.10-1nwtf+404+deb13u1+v3_all.deb
+Size: 179724
+SHA256: e690a1502c5514ee61e2d446701836308fc3b04584866abae996b046d5ece5e1
+SHA1: 26f2c8b0fdeff7af79c03f61b15fc3f7832c0056
+MD5sum: 706ae117b5bca24eb387ac834f51ab89
 Description: nginx web/proxy server - development headers
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server
@@ -96,7 +96,7 @@ Description: nginx web/proxy server - development headers
 
 Package: nginx-doc
 Source: nginx
-Version: 2:1.31.10-1nwtf+403+deb13u1+v3
+Version: 2:1.31.10-1nwtf+404+deb13u1+v3
 Architecture: all
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 104
@@ -104,11 +104,11 @@ Multi-Arch: foreign
 Homepage: https://nginx.net
 Priority: optional
 Section: doc
-Filename: pool/main/n/nginx/nginx-doc_1.31.10-1nwtf+403+deb13u1+v3_all.deb
+Filename: pool/main/n/nginx/nginx-doc_1.31.10-1nwtf+404+deb13u1+v3_all.deb
 Size: 79364
-SHA256: 1cff42cf9354f221dbaab79afe18a04867108ca141c4637caf0a4ee0607fc948
-SHA1: 9e1645388d0465075644ebac1719fcc9e0a8a218
-MD5sum: 51baf84d9f90f4356667e61191d46d95
+SHA256: 7d318d3bc5fb6a9686561d2ace814a25701f6c78a26f087f89d7d72bd6c30520
+SHA1: 7163a71b35b3bdfce37c0b8c5b847525950c863d
+MD5sum: dbf56c70fa964b751ca518c2c77c3fd9
 Description: small, powerful, scalable web/proxy server - documentation
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server
@@ -118,21 +118,21 @@ Description: small, powerful, scalable web/proxy server - documentation
 
 Package: nginx-extras
 Source: nginx
-Version: 2:1.31.10-1nwtf+403+deb13u1+v3
+Version: 2:1.31.10-1nwtf+404+deb13u1+v3
 Architecture: all
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 82
-Depends: nginx-full (>= 2:1.31.10-1nwtf+403+deb13u1+v3), nginx-full (<< 2:1.31.10-1nwtf+403+deb13u1+v3.1~), libnginx-mod-http-acme (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-auth-pam (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-dav-ext (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-echo (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-geoip (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-geoip2 (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-image-filter (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-ipdb (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-lua (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-perl (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-uploadprogress (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-upstream-fair (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-xslt-filter (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-mail (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-nchan (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-stream-geoip (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-stream-geoip2 (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-rtmp (= 2:1.31.10-1nwtf+403+deb13u1+v3)
-Suggests: nginx-doc (= 2:1.31.10-1nwtf+403+deb13u1+v3)
+Depends: nginx-full (>= 2:1.31.10-1nwtf+404+deb13u1+v3), nginx-full (<< 2:1.31.10-1nwtf+404+deb13u1+v3.1~), libnginx-mod-http-acme (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-auth-pam (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-dav-ext (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-echo (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-geoip (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-geoip2 (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-image-filter (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-ipdb (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-lua (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-perl (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-uploadprogress (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-upstream-fair (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-xslt-filter (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-mail (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-nchan (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-stream-geoip (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-stream-geoip2 (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-rtmp (= 2:1.31.10-1nwtf+404+deb13u1+v3)
+Suggests: nginx-doc (= 2:1.31.10-1nwtf+404+deb13u1+v3)
 Provides: httpd, httpd-cgi, nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/nginx-extras_1.31.10-1nwtf+403+deb13u1+v3_all.deb
-Size: 68944
-SHA256: f6d326daafd3c1b35304f4fbefc736f450c23ccd07213616bc041cbe9bf093f5
-SHA1: ab6cd14763d113dddeaddadafca7a15335b31d6d
-MD5sum: 9f469f3cf96a5444c2918a7347e3926e
+Filename: pool/main/n/nginx/nginx-extras_1.31.10-1nwtf+404+deb13u1+v3_all.deb
+Size: 68952
+SHA256: bf0dbcff93422c754483de0ca3f7c98efe33f59a92c8d79840535f4bf57a6268
+SHA1: dbd853303fd2338d42484c1e3cbcbc037f478b6a
+MD5sum: 897bff06c0229df2930fe64f6042ca19
 Description: nginx web/proxy server (extended metapackage)
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server
@@ -160,21 +160,21 @@ Description: nginx web/proxy server (extended metapackage)
 
 Package: nginx-full
 Source: nginx
-Version: 2:1.31.10-1nwtf+403+deb13u1+v3
+Version: 2:1.31.10-1nwtf+404+deb13u1+v3
 Architecture: all
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 79
-Depends: nginx (>= 2:1.31.10-1nwtf+403+deb13u1+v3), nginx (<< 2:1.31.10-1nwtf+403+deb13u1+v3.1~), libnginx-mod-http-headers-more-filter (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-cache-purge (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-fancyindex (= 2:1.31.10-1nwtf+403+deb13u1+v3), libnginx-mod-http-subs-filter (= 2:1.31.10-1nwtf+403+deb13u1+v3)
-Suggests: nginx-doc (= 2:1.31.10-1nwtf+403+deb13u1+v3)
+Depends: nginx (>= 2:1.31.10-1nwtf+404+deb13u1+v3), nginx (<< 2:1.31.10-1nwtf+404+deb13u1+v3.1~), libnginx-mod-http-headers-more-filter (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-cache-purge (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-fancyindex (= 2:1.31.10-1nwtf+404+deb13u1+v3), libnginx-mod-http-subs-filter (= 2:1.31.10-1nwtf+404+deb13u1+v3)
+Suggests: nginx-doc (= 2:1.31.10-1nwtf+404+deb13u1+v3)
 Provides: httpd, httpd-cgi, nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/nginx-full_1.31.10-1nwtf+403+deb13u1+v3_all.deb
-Size: 67964
-SHA256: bf9a7d4cd4f38f499f52e63e15b48c899b23c2922828df2e9ccba64c3065ceb8
-SHA1: 8bfac7b1675d15e55d1964e801d54abfc25158a2
-MD5sum: 76e43900a80db7f24b939a4815b4630c
+Filename: pool/main/n/nginx/nginx-full_1.31.10-1nwtf+404+deb13u1+v3_all.deb
+Size: 67960
+SHA256: b9d113be95ab79e62ce4364157bfbeab6243009005116dbd26818c4fb56c20b2
+SHA1: c0fc51a9483641700314cad6135d193ba936f03d
+MD5sum: 049350c20c84bb3f1d657fcb7bb4eca4
 Description: nginx web/proxy server (standard metapackage)
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server
@@ -185,21 +185,21 @@ Description: nginx web/proxy server (standard metapackage)
 
 Package: nginx-light
 Source: nginx
-Version: 2:1.31.10-1nwtf+403+deb13u1+v3
+Version: 2:1.31.10-1nwtf+404+deb13u1+v3
 Architecture: all
 Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
 Installed-Size: 82
-Depends: nginx-core (>= 2:1.31.10-1nwtf+403+deb13u1+v3), nginx-core (<< 2:1.31.10-1nwtf+403+deb13u1+v3.1~)
-Suggests: nginx-doc (= 2:1.31.10-1nwtf+403+deb13u1+v3)
+Depends: nginx-core (>= 2:1.31.10-1nwtf+404+deb13u1+v3), nginx-core (<< 2:1.31.10-1nwtf+404+deb13u1+v3.1~)
+Suggests: nginx-doc (= 2:1.31.10-1nwtf+404+deb13u1+v3)
 Provides: httpd, httpd-cgi, nginx
 Homepage: https://nginx.net
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx/nginx-light_1.31.10-1nwtf+403+deb13u1+v3_all.deb
-Size: 68388
-SHA256: 2126b22d67400ee354864918198eef0310c7d09900667c41ac7034fee30462bb
-SHA1: c76b90e75d1a0dd2c327d863c4a8b936122101c1
-MD5sum: 2db587f8fa446a2eee08c42fded9d9c3
+Filename: pool/main/n/nginx/nginx-light_1.31.10-1nwtf+404+deb13u1+v3_all.deb
+Size: 68384
+SHA256: fcd01807dd4d86682a88debd45a54fec136b2db612de8519d038ceb05e55dddb
+SHA1: 65b133aca4c8c7b1f0e3acf6fa298ade944a6cca
+MD5sum: 1bb1da8033c76c2d6e2803582eb8f0e0
 Description: nginx web/proxy server (basic metapackage)
  Nginx ("engine X") is a high-performance web and reverse proxy server
  created by Igor Sysoev. It can be used both as a standalone web server
